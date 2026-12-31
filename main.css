@@ -138,7 +138,7 @@ a:hover {
   margin: 0;
   max-width: 34em;
   font-family: var(--serif);
-  font-size: clamp(20px, 2.4vw, 25px);
+  font-size: clamp(18px, 2vw, 21px);
   line-height: 1.45;
   color: var(--ink-soft);
 }
