@@ -367,8 +367,8 @@ a.pub-title:hover {
 }
 
 /* ================== Small screens ================== */
-/* Hero stacks: text, then headshot, then the CV button */
-@media (max-width: 720px) {
+/* Hero stacks and centers: text, then headshot, then the CV button */
+@media (max-width: 860px) {
   .hero-inner {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
@@ -376,6 +376,16 @@ a.pub-title:hover {
       "photo"
       "actions";
     row-gap: 32px;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .hero-text {
+    align-items: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
   }
 }
 
